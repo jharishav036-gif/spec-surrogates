@@ -1,0 +1,7 @@
+system,method,us_per_traj_frame,n_traj,frames_measured,note
+lorenz,spec,6.807321999986016,20,50,"1 forward pass/frame, batch 20"
+lorenz,rk4_reference,65.47809300013796,20,50,RK4 x50 substeps/frame (reference convention)
+ks,spec,80.2357000009124,10,20,"1 conv forward pass/frame, batch 10"
+ks,ifrk4_reference,1114.134220000551,10,20,IF-RK4 x16 substeps/frame (reference scheme)
+robertson,spec,6.846635000101742,10,40,"1 forward pass/frame, batch 10"
+robertson,bdf_reference,895.3164349998132,10,40,scipy BDF over the log grid (reference scheme)

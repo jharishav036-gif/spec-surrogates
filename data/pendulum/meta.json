@@ -1,0 +1,44 @@
+{
+  "system": "pendulum",
+  "dt": 0.1,
+  "dim": 3,
+  "coordinates": "(sin q, cos q, p)",
+  "n_pool_traj": 30,
+  "n_frames_pool": 2000,
+  "n_calib_traj": 16,
+  "n_test_traj": 20,
+  "n_frames_traj": 601,
+  "substeps": 10,
+  "pool_integrator": "RK4 dt=dt/10 (non-chaotic system)",
+  "H_range": [
+    0.05,
+    2.8
+  ],
+  "mu": [
+    0.0,
+    -0.061725157386322414,
+    0.0
+  ],
+  "sigma": [
+    0.9961412930558377,
+    0.6718764146592877,
+    0.9961412930558377
+  ],
+  "train_var": [
+    0.5447718739144602,
+    0.45141791657407543,
+    1.5730074954217625
+  ],
+  "seeds": {
+    "pen_pool": 41,
+    "pen_val": 42,
+    "pen_calib": 43,
+    "pen_test": 44
+  },
+  "files": {
+    "pool": "81570e1cf803f8619124deac82e5e311275e2145dced36c2f052e1b26ad9b6c6",
+    "val": "95f0a211a0dfb68905430999a01e871ce2fe03e3e4eadd877b733b0609eaa819",
+    "calib": "4c67805e22b17e5752cb760978edc0295a69c5c87b9b6c7cacd7f14cb5b164da",
+    "test": "80e47ff4f989a88747d2e9e238a3558b8ae998e33b3c47fcd6e3c519d08b4cc7"
+  }
+}

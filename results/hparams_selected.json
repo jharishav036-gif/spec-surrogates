@@ -1,0 +1,50 @@
+{
+  "lorenz": {
+    "lam": 1.0,
+    "width": 128
+  },
+  "pendulum": {
+    "lam": 0.5,
+    "width": 128
+  },
+  "esn_lorenz": {
+    "system": "lorenz",
+    "kind": "esn",
+    "n_reservoir": 800,
+    "spectral_radius": 0.6,
+    "leak": 1.0,
+    "ridge": 1e-08,
+    "seed": 0,
+    "val_nmse": 3.934218618289403e-06
+  },
+  "esn_robertson": {
+    "system": "robertson",
+    "kind": "esn",
+    "n_reservoir": 300,
+    "spectral_radius": 0.99,
+    "leak": 1.0,
+    "ridge": 1e-05,
+    "seed": 0,
+    "val_nmse": 0.13958875741880022
+  },
+  "esn_ks": {
+    "system": "ks",
+    "kind": "esn",
+    "n_reservoir": 1600,
+    "spectral_radius": 0.9,
+    "leak": 1.0,
+    "ridge": 1e-05,
+    "seed": 0,
+    "val_nmse": 2.1520596796155886
+  },
+  "esn_pendulum": {
+    "system": "pendulum",
+    "kind": "esn",
+    "n_reservoir": 800,
+    "spectral_radius": 0.9,
+    "leak": 1.0,
+    "ridge": 1e-05,
+    "seed": 0,
+    "val_nmse": 0.22733878454407117
+  }
+}

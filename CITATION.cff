@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, data, or figures, please cite the
+  associated article by Rishav Jha and Suresh Kumar Sahani.
+title: >-
+  SPEC: symmetry-aware physics-informed ensembles with conformal
+  calibration for reliable surrogate modelling of nonlinear dynamical
+  systems
+type: software
+authors:
+  - family-names: Jha
+    given-names: Rishav
+    email: jharishav036@gmail.com
+    affiliation: >-
+      Faculty of Science, Technology and Engineering, Rajarshi Janak
+      University, MIT Campus, Janakpurdham, Nepal
+  - family-names: Sahani
+    given-names: Suresh Kumar
+    email: sureshsahani54@gmail.com
+    affiliation: >-
+      Faculty of Science, Technology and Engineering, Rajarshi Janak
+      University, MIT Campus, Janakpurdham, Nepal
+version: 1.0.0
+date-released: "2026-11-26"
+license: MIT
+keywords:
+  - surrogate modelling
+  - equivariant neural networks
+  - physics-informed learning
+  - conformal prediction
+  - uncertainty quantification
+  - chaotic dynamics
+  - stiff systems
+abstract: >-
+  Research code, deterministic datasets, results, and publication
+  figures for a study of one-step flow-map surrogates that combine
+  exact architectural equivariance (group averaging), RK4
+  flow-consistency and conservation objectives, and deep ensembles with
+  split-conformal calibration, evaluated on Lorenz-63, the Robertson
+  system, Kuramoto-Sivashinsky, and a Hamiltonian pendulum.

@@ -1,0 +1,98 @@
+{
+  "lorenz": {
+    "core": "mlp",
+    "core_kwargs": {
+      "hidden": 128,
+      "depth": 3
+    },
+    "lr": 0.001,
+    "wd": 1e-05,
+    "batch": 256,
+    "epochs": 150,
+    "patience": 40,
+    "M": 5,
+    "n_train": 8192,
+    "lambda_phys": 0.2,
+    "phys": "vector_field"
+  },
+  "robertson": {
+    "core": "mlp",
+    "core_kwargs": {
+      "hidden": 128,
+      "depth": 3
+    },
+    "lr": 0.001,
+    "wd": 1e-05,
+    "batch": 256,
+    "epochs": 300,
+    "patience": 60,
+    "M": 5,
+    "n_train": null,
+    "phys": "conservation"
+  },
+  "ks": {
+    "core": "conv",
+    "core_kwargs": {
+      "channels": 16,
+      "depth": 3,
+      "kernel": 7
+    },
+    "lr": 0.001,
+    "wd": 1e-05,
+    "batch": 64,
+    "epochs": 150,
+    "patience": 40,
+    "M": 3,
+    "n_train": 4096,
+    "phys": null
+  },
+  "pendulum": {
+    "core": "mlp",
+    "core_kwargs": {
+      "hidden": 128,
+      "depth": 3
+    },
+    "lr": 0.001,
+    "wd": 1e-05,
+    "batch": 256,
+    "epochs": 150,
+    "patience": 40,
+    "M": 5,
+    "n_train": 8192,
+    "lambda_phys": 0.5,
+    "phys": "energy"
+  },
+  "_method_flags": {
+    "spec": {
+      "use_group": true,
+      "use_phys": true,
+      "augment": false,
+      "conservation": true
+    },
+    "spec_nosym": {
+      "use_group": false,
+      "use_phys": true,
+      "augment": false,
+      "conservation": false
+    },
+    "spec_nophys": {
+      "use_group": true,
+      "use_phys": false,
+      "augment": false,
+      "conservation": false
+    },
+    "mlp": {
+      "use_group": false,
+      "use_phys": false,
+      "augment": false,
+      "conservation": false
+    },
+    "aug": {
+      "use_group": false,
+      "use_phys": false,
+      "augment": true,
+      "conservation": false
+    }
+  },
+  "_selection_protocol": "Hidden size/depth/lr fixed after a small grid on the Lorenz validation split; physics weights lambda selected on validation splits per system; identical budgets for all network methods; ESN hyper-parameters grid-searched on validation splits only."
+}
